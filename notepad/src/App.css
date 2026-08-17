@@ -1,0 +1,152 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.container {
+  display: flex;
+  width: 90vw;
+  max-width: 1200px;
+  height: 85vh;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  border: 1px solid #2a2a2a;
+}
+
+
+.left-bar {
+  width: 280px;
+  min-width: 250px;
+  background-color: #181818;
+  border-right: 1px solid #2d2d2d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+}
+
+
+.options-left-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #2d2d2d;
+  margin-bottom: 16px;
+}
+
+
+.new-note,
+.search-note,
+.delete-note {
+  border: none;
+  border-radius: 8px;
+  background-color: #2a2a2a;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.new-note:hover,
+.search-note:hover,
+.delete-note:hover {
+  background-color: #3d3d3d;
+  transform: translateY(-2px);
+}
+
+.new-note:active,
+.search-note:active,
+.delete-note:active {
+  transform: translateY(0);
+}
+
+
+.create,
+.search,
+.remove {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  filter: invert(1); 
+}
+
+.notes-array {
+  width: 100%;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.note-in-list {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #262626;
+  border-radius: 8px;
+  color: #d1d5db;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-left: 4px solid #3b82f6;
+  transition: all 0.2s ease-in-out;
+}
+
+.note-in-list:hover {
+  background-color: #333333;
+  color: #ffffff;
+  cursor: pointer;
+  transform: translateX(3px);
+}
+
+
+.page {
+  flex-grow: 1;
+  background-color: #1e1e1e;
+  height: 100%;
+  display: flex;
+}
+
+
+.notes-area {
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  color: #f3f4f6;
+  border: none;
+  outline: none;
+  padding: 24px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  resize: none;
+  font-family: inherit;
+}
+
+.notes-area::placeholder {
+  color: #6b7280;
+}
